@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fouadofficial5 — ملخصات التاريخ والجغرافيا</title>
+
+  <!-- CSS (سنضيفه بعدين في ملف style.css) -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- خطوط اختيارية (يمكن حذفها لاحقاً) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- خلفية/زينة (CSS سيهتم بها) -->
+  <div class="bg-blur"></div>
+  <div class="bg-grid"></div>
+
+  <!-- شريط علوي -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">IG</div>
+      <div class="brand-text">
+        <h1 class="gradient-title">fouadofficial5</h1>
+        <p class="muted">ملخصات دروس التاريخ والجغرافيا — موقع بسيط واحترافي</p>
+      </div>
+    </div>
+
+    <nav class="top-actions">
+      <button class="btn btn-ghost" data-go="home" type="button">الرئيسية</button>
+      <button class="btn btn-ghost" data-go="about" type="button">عن الموقع</button>
+    </nav>
+  </header>
+
+  <!-- مسار / Breadcrumb -->
+  <section class="breadcrumb">
+    <span class="chip" id="crumb-main">الرئيسية</span>
+    <span class="sep">›</span>
+    <span class="chip chip-soft" id="crumb-sub">اختيار المادة</span>
+  </section>
+
+  <main class="container">
+
+    <!-- ===================== HOME ===================== -->
+    <section class="view is-active" id="view-home" aria-label="الرئيسية">
+      <div class="hero card">
+        <div class="hero-text">
+          <h2 class="hero-title gradient-title">اختر المادة</h2>
+          <p class="muted">
+            ادخل للمادة ثم اختر الدرس، وسيظهر لك الملخص كاملًا كما في الأوراق.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-go="history" type="button">التاريخ</button>
+            <button class="btn btn-primary" data-go="geography" type="button">الجغرافيا</button>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num gradient-title">4</div>
+            <div class="stat-label muted">دروس</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num gradient-title">2</div>
+            <div class="stat-label muted">مواد</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num gradient-title">100%</div>
+            <div class="stat-label muted">ملخصات جاهزة</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="section-title gradient-title">التاريخ</h3>
+          <ul class="list">
+            <li>التنافس الإمبريالي واندلاع الحرب العالمية الأولى</li>
+            <li>اليقظة الفكرية في المشرق العربي</li>
+          </ul>
+          <button class="btn btn-soft" data-go="history" type="button">الدخول للتاريخ</button>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title gradient-title">الجغرافيا</h3>
+          <ul class="list">
+            <li>الاختيارات الكبرى لسياسة إعداد التراب الوطني</li>
+            <li>التهيئة الحضرية والريفية: أزمة المدينة والريف وأشكال التدخل</li>
+          </ul>
+          <button class="btn btn-soft" data-go="geography" type="button">الدخول للجغرافيا</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="view" id="view-about" aria-label="عن الموقع">
+      <div class="card">
+        <h2 class="section-title gradient-title">عن الموقع</h2>
+        <p class="muted">
+          هذا الموقع يجمع ملخصات 4 دروس (تاريخ + جغرافيا) في واجهات منظمة وسهلة القراءة.
+          يمكنك لاحقاً إضافة صور الخرائط أو الأعلام التاريخية داخل مجلد <span class="code">assets</span>.
+        </p>
+        <div class="actions-row">
+          <button class="btn btn-primary" data-go="home" type="button">رجوع للرئيسية</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HISTORY MENU ===================== -->
+    <section class="view" id="view-history" aria-label="التاريخ">
+      <div class="card">
+        <div class="head-row">
+          <h2 class="section-title gradient-title">التاريخ</h2>
+          <span class="pill">اختر درساً</span>
+        </div>
+
+        <div class="grid-2">
+          <button class="card card-click" data-go="lesson-ww1" type="button">
+            <h3 class="card-title gradient-title">التنافس الإمبريالي واندلاع الحرب العالمية الأولى</h3>
+            <p class="muted">ملخص الدرس + مفاهيم + أعلام تاريخية</p>
+          </button>
+
+          <button class="card card-click" data-go="lesson-yakdha" type="button">
+            <h3 class="card-title gradient-title">اليقظة الفكرية في المشرق العربي</h3>
+            <p class="muted">عوامل + تيارات + الدور في التطورات الفكرية</p>
+          </button>
+        </div>
+
+        <div class="actions-row">
+          <button class="btn btn-ghost" data-go="home" type="button">رجوع</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GEOGRAPHY MENU ===================== -->
+    <section class="view" id="view-geography" aria-label="الجغرافيا">
+      <div class="card">
+        <div class="head-row">
+          <h2 class="section-title gradient-title">الجغرافيا</h2>
+          <span class="pill">اختر درساً</span>
+        </div>
+
+        <div class="grid-2">
+          <button class="card card-click" data-go="lesson-territory" type="button">
+            <h3 class="card-title gradient-title">الاختيارات الكبرى لسياسة إعداد التراب الوطني</h3>
+            <p class="muted">تعريف + مبادئ + توجهات مجالية + دور السياسة</p>
+          </button>
+
+          <button class="card card-click" data-go="lesson-urbanrural" type="button">
+            <h3 class="card-title gradient-title">التهيئة الحضرية والريفية</h3>
+            <p class="muted">أزمة المدينة + أزمة الريف + أشكال التدخل</p>
+          </button>
+        </div>
+
+        <div class="actions-row">
+          <button class="btn btn-ghost" data-go="home" type="button">رجوع</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ================ LESSON: WW1 (HISTORY) ===================
+         ========================================================= -->
+    <section class="view" id="view-lesson-ww1" aria-label="درس الحرب العالمية الأولى">
+      <article class="card lesson">
+        <div class="lesson-top">
+          <h2 class="lesson-title gradient-title">التنافس الإمبريالي واندلاع الحرب العالمية الأولى</h2>
+          <div class="lesson-actions">
+            <button class="btn btn-ghost" data-go="history" type="button">رجوع للتاريخ</button>
+            <button class="btn btn-soft" type="button" data-action="print">طباعة</button>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <section class="block">
+          <h3 class="block-title gradient-title">1) مظاهر التنافس الإمبريالي</h3>
+          <div class="block-body">
+            <p><strong>التنافس الاقتصادي:</strong> ظهور قوى اقتصادية جديدة (ألمانيا، إيطاليا) منافسة لإنجلترا على الأسواق العالمية لتصريف الفائض الصناعي، ومراكز الثروات والمواد الأولية.</p>
+            <p><strong>التنافس السياسي:</strong> توتر العلاقات بين مجموعة من الدول: فرنسا وألمانيا (الألزاس واللورين)، إيطاليا والنمسا (الأطماع في البحر الأدرياتيكي)، أطماع روسيا في البلقان، ورغبة إنجلترا في التحكم في البحار والحفاظ على إمبراطوريتها.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">2) وسائل التنافس الإمبريالي</h3>
+          <div class="block-body">
+            <h4 class="sub-title">التحالفات الدبلوماسية</h4>
+            <ul class="list">
+              <li><strong>نظام الأحلاف (الألمان):</strong> تكوين الحلف الثلاثي (ألمانيا، النمسا-المجر، إيطاليا) في 20 ماي 1882.</li>
+              <li><strong>نظام الأحلاف الفرنسي:</strong> تكوين الوفاق الثلاثي (فرنسا، إنجلترا، روسيا) في 31 غشت 1907.</li>
+            </ul>
+
+            <h4 class="sub-title">التوجهات العسكرية</h4>
+            <ul class="list">
+              <li>تزايد/ارتفاع النفقات العسكرية البرية والبحرية في البلدان الأوروبية.</li>
+              <li>تزايد القوات العسكرية للدول السائرة نحو الحرب، ووضع القوانين العسكرية وتنظيم الجيش.</li>
+            </ul>
+
+            <div class="note">
+              <strong>ملاحظة:</strong> معارضة التيارات الاشتراكية لهذا التنافس والتسابق نحو التسلح، ولجأت الدول الإمبريالية إلى عقد مؤتمرات لتسوية خلافاتها (مثل: مؤتمر مدريد 1880، مؤتمر الجزيرة الخضراء 1906...).
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">3) الأزمات السياسية المغربية الممهدة للحرب</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>الأزمة الأولى (31 مارس 1905):</strong> زيارة إمبراطور ألمانيا لطنجة وتأكيده على حماية مصالح بلاده في المغرب من أي خطر أجنبي.</li>
+              <li><strong>الأزمة الثانية (1908–1909):</strong> التزام ألمانيا وفرنسا في تصريح مشترك بحماية مصالحهما الاقتصادية بالمغرب دون التدخل الألماني في المصالح السياسية الفرنسية.</li>
+              <li><strong>الأزمة الثالثة (01 يوليوز 1911):</strong> لجوء ألمانيا إلى الحلول العسكرية لحماية مصالحها الاقتصادية عند إرسالها لسفينة حربية لسواحل أكادير.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">4) الأزمات السياسية البلقانية الممهدة للحرب</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>الأزمة الأولى (05 أكتوبر 1908):</strong> ضم النمسا للبوسنة تحت تأييد ألمانيا رغم المعارضة الشديدة لروسيا وصربيا.</li>
+              <li><strong>الأزمة الثانية (بين 15 أكتوبر 1912 و30 ماي 1913):</strong> نهج تركيا سياسة التتريك (تقوية العناصر التركية على حساب القوميات الأخرى) — وقوع تحالف بين صربيا وبلغاريا... ودخول الدول البلقانية في حرب ضد تركيا — انهزام تركيا وفقدانها لعدة أراض.</li>
+              <li><strong>الأزمة الثالثة (بين 27 يونيو 1913 و10 غشت 1913):</strong> الصراع بين صربيا وبلغاريا وتدخل روسيا لصالح صربيا وتدعيم النمسا لبلغاريا — انهزام بلغاريا.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">5) اندلاع الحرب العالمية الأولى</h3>
+          <div class="block-body">
+            <p><strong>السبب المباشر للحرب:</strong> اغتيال ولي عهد النمسا وزوجته في مدينة سراييفو البوسنية على يد طالب صربي في 28 يونيو 1914.</p>
+
+            <p><strong>مراحل الحرب:</strong></p>
+            <ul class="list">
+              <li><strong>المرحلة الأولى (1914–1917):</strong> تفوق دول المحور (ألمانيا، النمسا-المجر، وإيطاليا المنضمة سنة 1915).</li>
+              <li><strong>المرحلة الثانية (1917–1918):</strong> انتصار الحلفاء (فرنسا، إنجلترا، والولايات المتحدة الأمريكية التي انضمت في نفس سنة انسحاب روسيا) وانسحاب روسيا بسبب الاضطرابات الداخلية.</li>
+            </ul>
+
+            <p><strong>نهاية الحرب:</strong> توقيع هدنة بعد استسلام ألمانيا وبذلك انتهت الحرب في نونبر 1918، وعقد مؤتمر الصلح في 18 يناير 1919 (فرساي).</p>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section class="block">
+          <h3 class="block-title gradient-title">المفاهيم والوقائع الأساسية</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>التنافس الإمبريالي:</strong> صراع وتسابق الدول الاستعمارية (الأوروبية خصوصاً) حول المستعمرات في العالم النامي خلال القرن 19 ومطلع القرن 20، بهدف توسيع الأسواق لتصريف فائضها الصناعي أو جلب المواد الأولية أو الفلاحية الغذائية، أو توسيع نفوذها الجيوسياسي.</li>
+              <li><strong>التحالفات الاستعمارية:</strong> اتفاقيات (ثنائية أو ثلاثية) بين الدول الأوروبية لأجل الدفاع العسكري المشترك في حالة وقوع حرب بسبب تنافسها حول المستعمرات.</li>
+              <li><strong>الوفاق الثلاثي:</strong> الحلف الدفاعي العسكري المشترك إبان الحرب العالمية الأولى وحلفائها، وتكون من فرنسا وإنجلترا وروسيا قبل انسحابها، ثم انضمت الولايات المتحدة الأمريكية سنة 1917.</li>
+              <li><strong>التحالف الثلاثي:</strong> الحلف العسكري المضاد للوفاق الثلاثي زمن الحرب العالمية الأولى، وتكون من ألمانيا والنمسا-المجر ثم إيطاليا المنضمة سنة 1915.</li>
+              <li><strong>مؤتمرات التسوية الاستعمارية:</strong> المؤتمرات والاتفاقيات المبرمة بين الدول الإمبريالية بهدف تسوية الخلافات والنزاعات بينها حول مناطق النفوذ في البلدان النامية لتفادي أي مواجهة دموية؛ ومن بينها: مؤتمر برلين الأول 1878، مؤتمر مدريد 1880، مؤتمر برلين الثاني 1884–1885، مؤتمر الجزيرة الخضراء 1906.</li>
+              <li><strong>الأزمات الدولية المؤدية للحرب العالمية الأولى:</strong> مواجهات حادة وتوترات واضحة حول المستعمرات أو المناطق المستقلة حديثاً قبل الحرب العالمية الأولى؛ ومن أهم المجالات: المغرب الأقصى بين فرنسا وألمانيا، ومنطقة البلقان المستقلة حديثاً عن الإمبراطورية العثمانية.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">أعلام تاريخية</h3>
+          <div class="block-body">
+            <div class="grid-2">
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">فرانسوا فرديناند (1863–1914)</h4>
+                  <p class="muted">ولي عهد النمسا الذي اغتيل في مدينة سراييفو البوسنية.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">آرثر نيفيل تشامبرلين (1869–1940)</h4>
+                  <p class="muted">رئيس وزراء بريطاني سابق.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">أوتو إدوارد ليوبولد فون بسمارك (1815–1898)</h4>
+                  <p class="muted">رجل دولة وسياسي بروسي-ألماني شغل منصب رئيس وزراء مملكة بروسيا قبل أن يصبح أول مستشار لألمانيا الموحدة.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">جورج بنيامين كليمنصو (1841–1929)</h4>
+                  <p class="muted">رجل دولة فرنسي، قاد فرنسا خلال الحرب العالمية الأولى، وكان أحد أقوى المساهمين في معاهدة فرساي.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- صور اختيارية (ضعها لاحقاً داخل assets) -->
+            <!--
+            <div class="media-row">
+              <img src="assets/ferdinand.jpg" alt="فرانسوا فرديناند" />
+              <img src="assets/chamberlain.jpg" alt="تشامبرلين" />
+            </div>
+            -->
+          </div>
+        </section>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         ============== LESSON: YAKDHA (HISTORY) ==================
+         ========================================================= -->
+    <section class="view" id="view-lesson-yakdha" aria-label="درس اليقظة الفكرية">
+      <article class="card lesson">
+        <div class="lesson-top">
+          <h2 class="lesson-title gradient-title">اليقظة الفكرية في المشرق العربي</h2>
+          <div class="lesson-actions">
+            <button class="btn btn-ghost" data-go="history" type="button">رجوع للتاريخ</button>
+            <button class="btn btn-soft" type="button" data-action="print">طباعة</button>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <section class="block">
+          <h3 class="block-title gradient-title">المفاهيم الأساس</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>اليقظة الفكرية:</strong> نهضة فكرية شهدتها بلاد الشام ومصر خلال القرن 19م، وتمثلت في ظهور نخبة مثقفة آنذاك داعية إلى التغيير على المستويات الاجتماعية والدينية والسياسية، مستفيدة من التحولات الداخلية للمشرق العربي والخارجية (الضغوط الأوروبية، ضعف السلطة المركزية العثمانية، ظهور المطابع والصحف والمجلات والمدارس...).</li>
+              <li><strong>المشرق العربي:</strong> يقصد به بلاد الشام وبلاد الرافدين والحجاز ومصر خلال القرن 19م زمن الاحتلال العثماني.</li>
+              <li><strong>السلفية:</strong> تيار فكري عربي محافظ، ظهر في المشرق العربي خلال القرن 19م، دعا إلى إصلاحات جذرية تقوم على أساس الرجوع إلى منابع العقيدة الإسلامية الصحيحة ونهج نظام سياسي شورى ومواجهة الاحتلال. ومن أبرز رواده: جمال الدين الأفغاني وعبد الرحمن الكواكبي ومحمد عبده.</li>
+              <li><strong>العلمانية:</strong> تيار فكري ليبرالي تبلور في المشرق العربي خلال القرن 19م، متشبع بالثقافة الغربية، دعا إلى النهج الديمقراطي والسياسي، وفصل الدين عن الدولة، ونبذ الفوارق الاجتماعية وتحرير المرأة. ومن أهم رواده: قاسم أمين، شبلي شميل، فرح أنطون، ورفاعة رافع الطهطاوي.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">1) عوامل اليقظة الفكرية</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>سياسية:</strong> ضعف الدولة العثمانية وبداية الضغوط الأوروبية على مناطق نفوذها (الحملة الفرنسية على مصر) — دور السياسات الإصلاحية لبعض البلدان العربية (إصلاحات محمد علي في مصر مثلاً) — تزايد الأطماع الأوروبية في الهيمنة على البلاد العربية وتفوقها عسكرياً في عدة مواجهات.</li>
+              <li><strong>ثقافية:</strong> ظهور المطابع والصحف والمجلات في كل من مصر والشام — إحياء اللغة العربية وانتشار الترجمة وتزايد استعمال الكتب والمجلات (العروة الوثقى...) — دور البعثات الطلابية والتبشيرية في مصر والشام — ظهور المدارس العصرية ونشاط الجمعيات الثقافية (الجمعية العلمية السورية مثلاً).</li>
+              <li><strong>اجتماعية:</strong> ظهور فئة جديدة مثقفة في مصر والشام متأثرة بالثقافة الغربية — انتشار التعليم وتوسع المدارس العصرية — المناداة بتعليم وتحرير المرأة.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">2) تيارات اليقظة الفكرية (مظاهرها)</h3>
+          <div class="block-body">
+            <div class="grid-2">
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">التيار السلفي</h4>
+                <p class="muted"><strong>من أهم رواده:</strong> جمال الدين الأفغاني، محمد عبده، عبد الرحمن الكواكبي.</p>
+                <ul class="list">
+                  <li><strong>دينياً:</strong> العودة إلى المنابع الصحيحة للعقيدة (القرآن والسنة) ونبذ البدع — فتح باب الاجتهاد والتوفيق بين الدين والعلم.</li>
+                  <li><strong>سياسياً:</strong> نهج مبدأ الشورى والديمقراطية في الحكم ونبذ الاستبداد — الدعوة إلى الاتحاد بين المسلمين ومواجهة الاستعمار.</li>
+                  <li><strong>اجتماعياً:</strong> الاهتمام بالتربية والتعليم باعتبارهما مدخلاً لإصلاح المجتمع — نقد الفوارق بين أفراد المجتمع والدعوة إلى تحقيق العدالة الاجتماعية.</li>
+                </ul>
+              </div>
+
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">التيار العلماني</h4>
+                <p class="muted"><strong>من أهم رواده:</strong> رفاعة الطهطاوي، قاسم أمين، فرح أنطون.</p>
+                <ul class="list">
+                  <li><strong>دينياً:</strong> حرية المعتقد الديني — نبذ العصبية الطائفية.</li>
+                  <li><strong>سياسياً:</strong> فصل الدين عن الدولة — تنظيم السلطة على أسس عصرية ديمقراطية — تحقيق الحرية والليبرالية.</li>
+                  <li><strong>اجتماعياً:</strong> نبذ الفوارق الاجتماعية والاستغلال — تحرير المرأة وتحديث المجتمع.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">3) دور اليقظة في التطورات الفكرية للمشرق العربي</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li>ظهور وعي وطني وقومي يدعو إلى الحفاظ على الهوية والوحدة الوطنية.</li>
+              <li>شيوع المثل القومية بدل المثل الدينية والطائفية.</li>
+              <li>ظهور تكتلات منظمة تعبر عن مطامح الشعوب العربية (مثل الحركات الحقوقية والوطنية المطالِبة بالحقوق العربية).</li>
+              <li>تزايد عدد الجمعيات العربية (والجمعيات الأدبية الداعية إلى النهضة).</li>
+              <li>مساهمة رواد النهضة العربية في بلورة مشروع سياسي إصلاحي نهضوي.</li>
+              <li>تزايد أهمية العمل السياسي في دواليب الدولة (مثل: منصب الوزارة لخير الدين، منصب الإفتاء لمحمد عبده...).</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">أعلام تاريخية</h3>
+          <div class="block-body">
+            <div class="grid-2">
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">جمال الدين الحسيني الأفغاني (1838–1897)</h4>
+                  <p class="muted">أحد الأعلام البارزين في النهضة المصرية ومن أعلام الفكر الإسلامي بالنسبة للتجديد.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">محمد بن عبده بن حسن خير الله (1849–1905)</h4>
+                  <p class="muted">من أبرز المجددين المصريين في الفقه الإسلامي في العصر الحديث.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">رفاعة رافع الطهطاوي (1801–1873)</h4>
+                  <p class="muted">من قادة النهضة العلمية في مصر.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">قاسم محمد أمين (1863–1908)</h4>
+                  <p class="muted">كاتب وأديب ومصلح اجتماعي، وأحد مؤسسي الحركة الوطنية في مصر.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">فرح أنطون (1874–1922)</h4>
+                  <p class="muted">من أعلام النهضة العلمانية العربية.</p>
+                </div>
+              </div>
+
+              <div class="person">
+                <div class="person-info">
+                  <h4 class="person-name">عبد الرحمن الكواكبي (1849–1902)</h4>
+                  <p class="muted">مفكر وعلامة سوري، رائد من رواد الحركة الإصلاحية العربية.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         ============ LESSON: TERRITORY (GEOGRAPHY) ===============
+         ========================================================= -->
+    <section class="view" id="view-lesson-territory" aria-label="درس إعداد التراب الوطني">
+      <article class="card lesson">
+        <div class="lesson-top">
+          <h2 class="lesson-title gradient-title">الاختيارات الكبرى لسياسة إعداد التراب الوطني</h2>
+          <div class="lesson-actions">
+            <button class="btn btn-ghost" data-go="geography" type="button">رجوع للجغرافيا</button>
+            <button class="btn btn-soft" type="button" data-action="print">طباعة</button>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <section class="block">
+          <h3 class="block-title gradient-title">المفهوم الأساس</h3>
+          <div class="block-body">
+            <p><strong>سياسة إعداد التراب الوطني:</strong> هي سياسة اعتمدها المغرب لتنظيم المجال بهدف التخفيف من التباينات بين الجهات وتحقيق تنمية مندمجة.</p>
+
+            <!-- خريطة اختيارية -->
+            <!-- ضع صورة الخريطة لاحقاً داخل assets ثم فعّل السطر -->
+            <!-- <img class="media" src="assets/map_territory.jpg" alt="خريطة التوجهات المجالية الكبرى" /> -->
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">1) التعريف</h3>
+          <div class="block-body">
+            <p>
+              <strong>سياسة إعداد التراب الوطني:</strong>
+              خطة إرادية شمولية تستهدف تنظيم وتهيئة التراب الوطني بكيفية شمولية تراعي التنمية الجهوية المتوازنة
+              والاستجابة للحاجات الفعلية للفرد والمجتمع على قاعدة العدالة السوسيو-مجالية، وتنتهج طريقة تشاورية
+              بإشراك مختلف الفاعلين في التصور الشمولي لإعداد التراب الوطني.
+            </p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">2) المبادئ الموجهة لسياسة إعداد التراب الوطني</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>اقتصادية:</strong> الرفع من الأداء الاقتصادي في مختلف القطاعات الاقتصادية عن طريق تحسين محيط الاستثمار وتوزيع الأنشطة في الوسط الريفي، والاهتمام بالصناعة التقليدية...</li>
+              <li><strong>طبيعية:</strong> صيانة وتدبير الموارد الطبيعية والمحافظة على التراث من خلال عقلنة استغلال الموارد، وحل إشكالية العقار في الأرياف والحواضر، وحماية التراث الثقافي بمختلف مكوناته...</li>
+              <li><strong>حضرية:</strong> ربط السياسة الحضرية بالإطار الشمولي لسياسة إعداد التراب عبر: تنمية القطاع العصري ورد الاعتبار للقطاع التقليدي غير المهيكل، تحسين الخدمات الاجتماعية، تفعيل القوانين الخاصة بالتعمير...</li>
+              <li><strong>بشرية:</strong> تأهيل الموارد البشرية وذلك بالقضاء على الأمية وإصلاح مناهج التعليم وتكوين الأطر وتطوير البحث العلمي...</li>
+              <li><strong>سياسية:</strong> تدعيم الوحدة الوطنية والمشاركة والديمقراطية...</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">3) الاختيارات والتوجهات المجالية الكبرى (ومجالاتها)</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>الأقاليم الشمالية:</strong> تدعيم بعدها الحدودي الأورومتوسطي وتأهيل المجالات الحدودية لمواجهة إكراهات العولمة الاقتصادية.</li>
+              <li><strong>المناطق الجبلية:</strong> المحافظة على مواردها المتنوعة في إطار التضامن المجالي وحماية الأوساط البيئية الغابوية من التدهور في إطار تحقيق التنمية المستدامة.</li>
+              <li><strong>المناطق الصحراوية وشبه الصحراوية:</strong> يندرج توجه الاهتمام بها في إطار الاندماج الجهوي وتدبير المجالات ذات البيئات الهشة أو القاحلة.</li>
+              <li><strong>المدارات المسقية:</strong> يرتبط رهانها بالأمن الغذائي ومواجهة إكراهات الانفتاح على السوق الدولية.</li>
+              <li><strong>مناطق البور:</strong> تستهدف سياسة الإعداد الاهتمام بها في إطار التوازنات المجالية على قاعدة التنمية المتوازنة.</li>
+              <li><strong>الساحل:</strong> تأهيل مجاله من أجل الانفتاح خاصة على المجال الأورومتوسطي والاتحاد الأوروبي وعلى باقي القوى الاقتصادية والتكتلات.</li>
+              <li><strong>الشبكة الحضرية:</strong> تأهيل المجالات الحضرية بمختلف مستوياتها لمواجهة إكراهات الضغط الديمغرافي بشكل ينظم قطاع السكن والأنشطة الاقتصادية والخدمات.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">4) دور سياسة إعداد التراب في تهيئة المجال وتحقيق التنمية</h3>
+          <div class="block-body">
+            <div class="grid-2">
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">على مستوى المجال الريفي</h4>
+                <ul class="list">
+                  <li>توفير بنيات وتجهيزات تحتية لممارسة أنشطة اقتصادية متنوعة خاصة في القطاع الفلاحي.</li>
+                  <li>خلق أنشطة اقتصادية وفرص الشغل مدرة للدخل من أجل تنمية الأرياف المغربية.</li>
+                </ul>
+              </div>
+
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">على مستوى المجال الحضري</h4>
+                <ul class="list">
+                  <li>مشاريع السكن لمواجهة السكن الهزيل والعشوائي وتوفير حاجات ذوي الدخل المحدود والمتوسط.</li>
+                  <li>مشاريع التجهيزات التحتية والخدمات.</li>
+                  <li>مشاريع توطين الصناعة بشكل يراعي سلامة البيئة والتنمية المستدامة.</li>
+                  <li>اعتماد نهج المقاربة الشمولية في تصور/إعداد مشاريع التهيئة وإنجازها.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         =========== LESSON: URBAN & RURAL (GEOGRAPHY) ============
+         ========================================================= -->
+    <section class="view" id="view-lesson-urbanrural" aria-label="درس التهيئة الحضرية والريفية">
+      <article class="card lesson">
+        <div class="lesson-top">
+          <h2 class="lesson-title gradient-title">التهيئة الحضرية والريفية: أزمة المدينة والريف وأشكال التدخل</h2>
+          <div class="lesson-actions">
+            <button class="btn btn-ghost" data-go="geography" type="button">رجوع للجغرافيا</button>
+            <button class="btn btn-soft" type="button" data-action="print">طباعة</button>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <section class="block">
+          <h3 class="block-title gradient-title">المفاهيم الأساس</h3>
+          <div class="block-body">
+            <ul class="list">
+              <li><strong>التهيئة الحضرية:</strong> هي عمليات الإعداد التي تنجزها الدولة لضبط توسع المدينة، وتنظيم مجالها الجغرافي عمرانياً واقتصادياً واجتماعياً.</li>
+              <li><strong>التهيئة الريفية:</strong> مجموع التدخلات العمومية في الأرياف لتوفير التجهيزات الإنتاجية والبنيات التحتية والخدمات العمومية، والقيام بأعمال الإعداد والاستصلاح.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">1) مظاهر أزمة المدن المغربية وعواملها</h3>
+          <div class="block-body">
+            <h4 class="sub-title">المظاهر</h4>
+            <ul class="list">
+              <li><strong>أزمة السكن:</strong> العجز في تلبية الحاجيات في السكن القانوني، استمرار تفشي السكن الصفيحي وغير القانوني، تدهور السكن العتيق بالمدن القديمة...</li>
+              <li><strong>أزمة التشغيل:</strong> ارتفاع معدلات البطالة نتيجة قلة فرص الشغل...</li>
+              <li><strong>أزمة التجهيزات:</strong> ضعف التجهيزات الخاصة بالماء الشروب والتطهير والكهرباء...</li>
+              <li><strong>أزمة الخدمات العمومية:</strong> عدم كفاية المرافق العمومية وتفشي القطاعات غير المهيكلة.</li>
+              <li><strong>أزمة البيئة الحضرية:</strong> التلوث الهوائي الناتج عن كثافة الأنشطة الصناعية واكتظاظ حركة النقل، إضافة إلى ضيق المساحات الخضراء.</li>
+            </ul>
+
+            <h4 class="sub-title">العوامل</h4>
+            <ul class="list">
+              <li><strong>العامل الديمغرافي:</strong> ارتفاع نسبة التزايد الطبيعي ومعدل صافي الهجرة بالمدن.</li>
+              <li><strong>العامل السوسيو-اقتصادي:</strong> اختلال التوازن بين العرض والطلب فيما يخص الشغل نتيجة ضعف الاستثمارات وضعف الأنشطة الاقتصادية.</li>
+              <li><strong>العامل التنظيمي:</strong> عدم تطبيق وثائق التعمير الخاصة بتنظيم المجال الحضري والعمراني، خاصة في المدن الكبرى.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">2) مظاهر أزمة الأرياف المغربية وعواملها</h3>
+          <div class="block-body">
+            <h4 class="sub-title">المظاهر</h4>
+            <ul class="list">
+              <li><strong>على مستوى الموارد الطبيعية:</strong> تدهور الغطاء النباتي وتراجعه بفعل الحرائق والرعي المفرط والزحف العمراني — تدهور التربة بفعل الانجراف في المناطق المنحدرة وتراجع خصوبتها في المناطق المروية — نفاذ الفرشة المائية الباطنية وارتفاع درجة ملوحتها...</li>
+              <li><strong>على مستوى الهياكل العقارية:</strong> تعقد القانون/الوضعية العقارية للأراضي بتعدد وتنوع أشكالها (الملك، الأحباس، الكيش...) — تجزؤ الملكيات والحيازات الزراعية...</li>
+              <li><strong>على مستوى البنية التحتية والتجهيزات والخدمات الاجتماعية:</strong> ضعف البنى التحتية والتجهيزات الأساسية والخدمات الاجتماعية.</li>
+            </ul>
+
+            <h4 class="sub-title">العوامل</h4>
+            <ul class="list">
+              <li><strong>العامل التنظيمي:</strong> يرتبط بتركيز الدولة في السنوات الماضية على تجهيز مناطق وإغفال أخرى.</li>
+              <li><strong>العامل الاجتماعي:</strong> كثرة السكان ذوي الضيعات الصغيرة أو بدون أرض مما ينتج عنه تدفق أفواج المهاجرين نحو المدن وبالتالي نشوء ظاهرة البوار الاجتماعي.</li>
+              <li><strong>العامل المناخي:</strong> توالي سنوات الجفاف منذ بداية الثمانينيات من القرن العشرين.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="block">
+          <h3 class="block-title gradient-title">3) أشكال التدخل لمعالجة أزمات المدن والأرياف المغربية</h3>
+          <div class="block-body">
+            <div class="grid-2">
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">أشكال التدخل في المدن</h4>
+                <ul class="list">
+                  <li>تدخلات تهدف إلى حل أزمة السكن عبر برامج السكن الاقتصادي والاجتماعي...</li>
+                  <li>تدخلات تستهدف نشر الصناعة أو إعادة توطينها للتخفيف عن مركز المدينة.</li>
+                  <li>تدخلات لاستغلال المؤهلات الطبيعية (البيئية) في مشاريع ومحطات سياحية مندمجة في إطار المخطط "الأزرق"، بهدف تدعيم الاقتصاد المحلي والوطني وخلق فرص الشغل.</li>
+                </ul>
+              </div>
+
+              <div class="mini-card">
+                <h4 class="sub-title gradient-title">أشكال التدخل في الأرياف</h4>
+                <ul class="list">
+                  <li>برامج استراتيجية 2020 للتنمية القروية.</li>
+                  <li><strong>برنامج الكهربة الشاملة للعالم القروي (PERG):</strong> تعميم الاستفادة من الكهرباء في الأرياف.</li>
+                  <li>اعتماد مقاربة تشاركية في تدبير المجال القروي عبر إشراك الفاعلين المحليين.</li>
+                  <li>برامج التنمية الاقتصادية والاجتماعية والبرامج التجهيزية، وبرامج التهيئة الريفية حسب التصميم الوطني لإعداد التراب (2004).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="muted">© <span id="year"></span> fouadofficial5</span>
+      <span class="dot">•</span>
+      <span class="muted">ملخصات دروس — تاريخ وجغرافيا</span>
+    </div>
+  </footer>
+
+  <!-- JavaScript (سنضيفه بعدين في ملف script.js) -->
+  <script src="script.js"></script>
+</body>
+</html>
